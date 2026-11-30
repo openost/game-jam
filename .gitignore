@@ -1,14 +1,7 @@
-# see README:
-winner-screens/gewinner-fotos/*
-winner-screens/archiv
-
 
 *.ignored
 *.afphoto~lock~
 *Zone.Identifier
 .direnv
 result
-signups/signups.sqlite
 img
-poster/certificate/certificate.typ
-poster/certificate/certificate.pdf
