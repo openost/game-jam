@@ -1,3 +1,8 @@
+# see README:
+winner-screens/gewinner-fotos/*
+winner-screens/archiv
+
+
 *.ignored
 *.afphoto~lock~
 *Zone.Identifier
