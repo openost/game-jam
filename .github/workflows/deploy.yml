@@ -1,4 +1,4 @@
-name: Deploy html site to gh pages
+name: Deploy html site
 
 on:
   push:
@@ -37,7 +37,7 @@ jobs:
           if [ -z "$RELEASE" ]; then echo "Could not determine release name"; exit 1; fi
           echo "export DOCKER_TAGS='openhsr/gamejam:latest openhsr/gamejam:${RELEASE}'" >> .ci-env
       - name: Build Docker image
-        run: | 
+        run: |
           set -euxo pipefail
           source .ci-env
           docker build --file=./Dockerfile --tag=openhsr/gamejam .
@@ -47,7 +47,7 @@ jobs:
       - name: Publish Docker image
         run: |
           set -euxo pipefail
-          source .ci-env 
+          source .ci-env
           echo "$DOCKER_PASSWORD" | docker login -u "$DOCKER_USERNAME" --password-stdin
           for tag in $DOCKER_TAGS; do
               docker push "$tag"
