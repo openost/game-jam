@@ -55,7 +55,7 @@
   src:
     url("fonts/roboto/roboto-condensed-v31-latin-600.woff2") format("woff2"),
     /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
-      url("fonts/roboto/roboto-condensed-v31-latin-600.ttf") format("truetype");
+    url("fonts/roboto/roboto-condensed-v31-latin-600.ttf") format("truetype");
   /* Chrome 4+, Firefox 3.5+, IE 9+, Safari 3.1+, iOS 4.2+, Android Browser 2.2+ */
 }
 
@@ -83,7 +83,7 @@
   src:
     url("fonts/roboto/roboto-condensed-v31-latin-700.woff2") format("woff2"),
     /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
-      url("fonts/roboto/roboto-condensed-v31-latin-700.ttf") format("truetype");
+    url("fonts/roboto/roboto-condensed-v31-latin-700.ttf") format("truetype");
   /* Chrome 4+, Firefox 3.5+, IE 9+, Safari 3.1+, iOS 4.2+, Android Browser 2.2+ */
 }
 
@@ -111,7 +111,7 @@
   src:
     url("fonts/roboto/roboto-condensed-v31-latin-800.woff2") format("woff2"),
     /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
-      url("fonts/roboto/roboto-condensed-v31-latin-800.ttf") format("truetype");
+    url("fonts/roboto/roboto-condensed-v31-latin-800.ttf") format("truetype");
   /* Chrome 4+, Firefox 3.5+, IE 9+, Safari 3.1+, iOS 4.2+, Android Browser 2.2+ */
 }
 
@@ -139,7 +139,7 @@
   src:
     url("fonts/roboto/roboto-condensed-v31-latin-900.woff2") format("woff2"),
     /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
-      url("fonts/roboto/roboto-condensed-v31-latin-900.ttf") format("truetype");
+    url("fonts/roboto/roboto-condensed-v31-latin-900.ttf") format("truetype");
   /* Chrome 4+, Firefox 3.5+, IE 9+, Safari 3.1+, iOS 4.2+, Android Browser 2.2+ */
 }
 
@@ -165,7 +165,7 @@ body {
 
 main {
   background: linear-gradient(0deg,
-    var(--color-orange),
+      var(--color-orange),
       var(--color-orange-dark));
   min-height: 100vh;
   display: block;
@@ -374,12 +374,42 @@ a:active {
   color: var(--color-orange);
 }
 
+form {
+  width: 100%;
+
+  & fieldset {
+    border: 2px solid var(--color-accent);
+
+    & label {
+      display: inline;
+    }
+  }
+
+  & label {
+    display: inline-block;
+    width: 29%;
+  }
+
+  & label:has(+ input[required])::after  {
+    content: "*";
+  }
+
+  & label+input[type="text"],
+  & label+input[type="email"] {
+    width: 69%;
+    /* nice */
+    padding: 0;
+    border: none;
+  }
+}
+
 .button {
   display: flex;
   justify-content: center;
 }
 
-.button > a {
+.button>a,
+.button>button {
   background-color: var(--color-accent);
   color: var(--color-white);
   text-decoration: none;
@@ -387,9 +417,11 @@ a:active {
   text-transform: uppercase;
   font-size: 1.2rem;
   transition: background-color 0.25s;
+  border: none;
 }
 
-.button > a:hover {
+.button>a:hover,
+.button>button:hover {
   background-color: var(--color-dark);
   transition: background-color 0.25s;
 }
