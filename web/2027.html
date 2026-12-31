@@ -59,14 +59,19 @@
             <input type="text" id="first_name" name="first_name" required autocomplete="given-name" />
             <label for="last_name">Nachname</label>
             <input type="text" id="last_name" name="last_name" autocomplete="family-name" />
-            <input type="radio" id="m" name="gender" />
-            <label for="m">Männlich</label>
-            <br />
-            <input type="radio" id="w" name="gender" />
-            <label for="w">Weiblich</label>
-            <br />
-            <input type="radio" id="n" name="gender" />
-            <label for="n">Non-Binär</label>
+            <label for="team">Teamname</label>
+            <input type="text" id="team" name="team" />
+            <fieldset>
+              <legend>Geschlecht</legend>
+              <input type="radio" id="m" name="gender" />
+              <label for="m">Männlich</label>
+              <br />
+              <input type="radio" id="w" name="gender" />
+              <label for="w">Weiblich</label>
+              <br />
+              <input type="radio" id="n" name="gender" />
+              <label for="n">Non-Binär</label>
+            </fieldset>
             <fieldset>
               <legend>
                 Ich möchte gerne an diesen Tagen Essen reservieren
@@ -88,6 +93,23 @@
               <br />
               <input type="checkbox" id="food_3_n" name="food_3_n" />
               <label for="food_3_n">Sonntag Mittag</label>
+              <br />
+              <label for="allergies">Allergien/Ernährungsvorlieben</label>
+              <input type="textarea" id="allergies" name="allergies" />
+            </fieldset>
+            <fieldset>
+              <legend>Ich habe schon Erfahrung mit</legend>
+              <input type="checkbox" id="godot" name="godot" />
+              <label for="godot">Godot</label>
+              <br />
+              <input type="checkbox" id="unity" name="unity" />
+              <label for="unity">Unity</label>
+              <br />
+              <input type="checkbox" id="none" name="none" />
+              <label for="none">Keine</label>
+              <br />
+              <label for="other">Andere</label>
+              <input type="textarea" id="other" name="other" />
             </fieldset>
             <altcha-widget challenge="https://mgr.open-ost.ch/challenge" name="altchaToken"></altcha-widget>
             <div class="button">
