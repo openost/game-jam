@@ -337,6 +337,13 @@ h2 {
   justify-items: center;
 }
 
+.visuals.with-form {
+  grid-template-areas:
+    "btn btn"
+    "jam -"
+    "jam lid";
+}
+
 .visuals img {
   width: 220px;
 }
@@ -374,6 +381,12 @@ a:active {
   color: var(--color-orange);
 }
 
+#signup-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-area: btn;
+}
+
 form {
   width: 100%;
 
@@ -390,7 +403,7 @@ form {
     width: 29%;
   }
 
-  & label:has(+ input[required])::after  {
+  & label:has(+ input[required])::after {
     content: "*";
   }
 
@@ -405,6 +418,11 @@ form {
   & input[type="textarea"] {
     width: 100%;
     min-height: 3rem;
+  }
+
+  & .end-info {
+    width: 100%;
+    text-align: center;
   }
 }
 
@@ -520,6 +538,10 @@ form {
 
   .visuals {
     grid-template-areas: "btn btn" "jam -  " "jam lid";
+  }
+
+  #signup-form {
+    grid-template-columns: 1fr;
   }
 
   .img-lid {
