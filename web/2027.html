@@ -329,6 +329,24 @@
       </div>
     </section>
   </main>
+
+  <script>
+    document
+      .querySelector("#signup-form")
+      .addEventListener("submit", async (e) => {
+        e.preventDefault();
+        const form = e.currentTarget;
+        const response = await fetch(form.action, {
+          method: form.method,
+          body: new FormData(form),
+        });
+        document.querySelector(
+          "#signup-form .signup-form-status",
+        ).textContent = response.ok
+            ? "Super! Du solltest bald ein E-Mail erhalten"
+            : "Etwas ist schief geloffen... Versuche es bitte nochmals oder sende ein E-Mail an info@open-ost.ch";
+      });
+  </script>
 </body>
 
 </html>
