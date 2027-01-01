@@ -340,7 +340,6 @@ h2 {
 .visuals.with-form {
   grid-template-areas:
     "btn btn"
-    "jam -"
     "jam lid";
 }
 
@@ -390,6 +389,12 @@ a:active {
 form {
   width: 100%;
 
+  & input {
+    padding: 0;
+    margin: 0;
+    border: none;
+  }
+
   & fieldset {
     border: 2px solid var(--color-accent);
 
@@ -398,7 +403,8 @@ form {
     }
   }
 
-  & label {
+  & label:has(+ input[type="text"]),
+  & label:has(+ input[type="email"]) {
     display: inline-block;
     width: 29%;
   }
@@ -409,10 +415,8 @@ form {
 
   & label+input[type="text"],
   & label+input[type="email"] {
-    width: 69%;
     /* nice */
-    padding: 0;
-    border: none;
+    width: 69%;
   }
 
   & input[type="textarea"] {
