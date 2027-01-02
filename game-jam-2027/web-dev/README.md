@@ -18,6 +18,7 @@ Wieso TS Lösung und nicht andere Programmiersprache? Weil es sich so gut und ei
 - [ ] Abstände zwischen Text und HTML Tags (z.B. `text und<a href..>`)
 - [ ] alle Links im Text korrekt anzeigen
 - [ ] static.css auflösen
+- [ ] HTML head meta elemente auslagern (komponente?)
 
 ---------------
 
