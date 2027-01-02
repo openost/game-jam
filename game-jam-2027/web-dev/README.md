@@ -10,15 +10,20 @@ Kein schlechtes CSS (keine #ids referenzieren!), jedoch unschöner Tailwind Code
 Wieso TS Lösung und nicht andere Programmiersprache? Weil es sich so gut und einfach dafür eignet, wenig Einarbeitungsaufwand, viele Tools vorhanden. Und am Schluss wird es zu einer HTML,CSS,JS Seite gebaut.
 
 ## TODO
-- [ ] minecraftia Font ersetzen mit schönerer Schriftfamilie (selber anpassen, weil ich keine bessere Font finde?)
-- [ ] itch io game selber hosten ohne iframe (Dateien sind vorhanden)
 - [ ] Bildergalerie für Fotos erstellen
   - [ ] https://docs.astro.build/en/recipes/build-custom-img-component/
-- [ ] JS für Signup in Astro
+- [ ] JS für Signup in Astro umsetzen
+- [ ] Formular verbessern (Komponente nutzen, Styling, Inhalt?)
+- [ ] Testing
+  - [ ] Test für Formular erstellen (unit test? manueller test mit email vereinfachen? Fehlermeldung oder ERfolg wird angezeigt)
 - [ ] Abstände zwischen Text und HTML Tags (z.B. `text und<a href..>`)
 - [ ] alle Links im Text korrekt anzeigen
+
+- [ ] minecraftia Font ersetzen mit schönerer Schriftfamilie (selber anpassen, weil ich keine bessere Font finde?)
+- [ ] itch io game selber hosten ohne iframe (Dateien sind vorhanden)
 - [ ] static.css auflösen
 - [ ] HTML head meta elemente auslagern (komponente?)
+- [ ] Youtube Videos nur laden und anzeigen wenn Cookies akzeptiert
 
 ---------------
 
