@@ -15,7 +15,9 @@ vor release 2027
 - [ ] Abstände zwischen Text und HTML Tags (z.B. `text und<a href..>`)
 - [ ] alle Links im Text korrekt anzeigen
 - [ ] Docker Build automatisieren https://docs.astro.build/en/recipes/docker/
-  - [ ] ich habe jetzt einfach den `dist` Ordner zu `/web` kopiert
+  - (ich habe jetzt einfach den `dist` Ordner zu `/web` kopiert)
+  - [ ] Dockerfile erstellen
+  - [ ] Dateien von game-jam-2027/web-dev zu /web verschieben
 
 hohe Priorität
 - [ ] Bildergalerie für Fotos erstellen
