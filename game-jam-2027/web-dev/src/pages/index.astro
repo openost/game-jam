@@ -1,0 +1,142 @@
+---
+import "../styles/global.css";
+import SignupForm from "../components/homepage/SignupForm.astro";
+import GameJamGame from "../components/homepage/GameJamGame.astro";
+import SponsorsAndPartners from "../components/homepage/SponsorsAndPartners.astro";
+import Inspiration from "../components/homepage/Inspiration.astro";
+import Program from "../components/homepage/Program.astro";
+
+import {Button} from '../components/game-jam-planner/ui/button.tsx';
+---
+
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <title>Open Game Jam</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="Der Open Game Jam der open\OST im Mai 2027!" />
+  <link rel="icon" type="image/png" sizes="32x32" href="img/jam.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="img/jam.png" />
+  <link rel="apple-touch-icon" type="image/png" sizes="180x180" href="img/jam.png" />
+  <link rel="icon" href="/favicon.ico" />
+
+  <meta name="theme-color" content="#f9b26f" />
+  <meta property="og:title" content="Open Game Jam" />
+  <meta property="og:description"
+    content="Der Open Game Jam der open\OST im Mai 2027! Game Jam in Rapperswil, Schweiz an der Ostschweizer Fachhochschule. " />
+  <meta property="og:image" content="img/jam.png" />
+  <meta name="twitter:card" content="Der Open Game Jam der open\OST im Mai 2027!" />
+  <meta name="twitter:site" content="https://game-jam.open-ost.ch" />
+  <meta name="twitter:title" content="Open Game Jam" />
+  <meta name="twitter:description" content="Der Open Game Jam der open\OST im
+      Mai 2027!" />
+  <meta name="twitter:image" content="img/jam.png" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <!-- <link rel="stylesheet" href="style.css" /> -->
+
+  <script async defer src="https://cdn.jsdelivr.net/gh/altcha-org/altcha/dist/main/altcha.min.js"
+    type="module"></script>
+
+		<meta name="generator" content={Astro.generator} />
+
+</head>
+
+<body>
+  <main>
+    <section>
+
+      <h1 class="title">
+        <p id="open">OPEN</p>
+        <p id="game-jam">GAME JAM</p>
+      </h1>
+      <div class="subtitle">
+        <p class="date h2">28.–30. Mai 2027</p>
+        <p class="place h2">OST Rapperswil</p>
+        <p class="desc">
+          Mit Einführung in Godot <img src="img/godot.png" />
+          <br />
+          Alleine oder als Gruppe anmelden
+          <br />
+          Coole Preise!
+        </p>
+      </div>
+      <div>
+        <div class="visuals with-form">
+          <img class="img-jam" src="img/jam.png" />
+          <img class="img-lid" src="img/jam-lid.png" />
+        <!-- <SignupForm /> -->
+        </div>
+      </div>
+    </section>
+    <section>
+      <h2>Games auf itch.io</h2>
+
+      <div class="flex justify-center">
+
+          <Button class="" type='button' >
+              <a class="text-white" href="https://open-ost.ch/itch-io-2026">Spiele die Games des Game Jam 2026</a>
+            </Button>
+        </div>
+
+    </section>
+    <section>
+      <h2>Wo?</h2>
+      <div class="content">
+        <p>
+          An der OST Rapperswil im Raum 1.207. Eine Wegbeschreibung ist hier
+          zu finden: <a
+            href="https://geometalab.gitlab.io/campus-maps-with-openstreetmap/ost-campus-map/RJ/index.html?search=way/902567888">
+            geometalab.
+          </a> Du kannst vom Bahnhof Rapperswil SG die OST zu Fuss erreichen, es
+          werden ab der OST Schilder mit Wegweiser zum Zimmer aufgehängt.
+        </p>
+      </div>
+    </section>
+    <section>
+      <h2>Was?</h2>
+      <div class="content">
+        <p class="">
+          Ein Game Jam ist ein Zusammentreffen von Personen, um gemeinsam
+          innerhalb einer kurzen Zeitspanne ein Spiel zu entwickeln. Dabei
+          arbeiten Personen mit verschiedenen Kenntnissen interdisziplinär
+          zusammen.
+          <br> <a class="link" href="https://de.wikipedia.org/wiki/Game_Jam" target="_blank"
+          title="Game Jam auf Wikipedia">Wikipedia-Artikel zu Game Jam</a>
+        </p>
+        <p>
+          Dieses Mal geht es um das Thema <strong>open</strong>, du bist frei
+          was du damit verbindest.
+          <br />
+          Ein paar Beispiele: ein offenes Konfitürenglas, eine offene Tür oder
+          etwas was Open Source ist.
+        </p>
+        <p>
+          Organisiert vom <a class="link" href="https://www.open-ost.ch/events/game-jam/" target="_blank"
+            title="Der Game Jam auf der Open Ost Website"> <strong>open\OST</strong>
+          </a> Verein an der OST Rapperswil, Schweiz.
+        </p>
+        <p>
+          Fragen? Du kannst du uns auf <a class="link" href="https://matrix.to/#/#game-jam:open-ost.ch" title="Matrix link">Matrix</a> oder <a class="link" href="https://discord.gg/ck3jGP3sc" title="Discord link">
+            Discord</a> kontaktieren.
+        </p>
+        <!-- <Program /> -->
+      </div>
+    </section>
+    <section class="desktop-only js-only">
+        <h2>Unser kleines Game zum Game Jam</h2>
+        <GameJamGame />
+    </section>
+
+    <section>
+      <h2>Inspiration</h2>
+      <Inspiration />
+    </section>
+
+    <section class="sponsors">
+      <SponsorsAndPartners />
+    </section>
+  </main>
+
+</body>
+
+</html>

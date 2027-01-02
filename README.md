@@ -13,3 +13,7 @@ Fragen? Du kannst du uns auf [Matrix](https://matrix.to/#/#game-jam:open-ost.ch)
 ## "open Game Jam" Game Repository
 
 - https://codeberg.org/jasmin-f/godot-jam-overflow
+
+## Development
+
+Webserver auf Linux starten ohne Dockerfile im /web Ordner `httpd -f -v -p 3000`

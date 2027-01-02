@@ -1,0 +1,110 @@
+---
+---
+
+<noscript>
+  <div class="email button">
+    <a
+      href="mailto:info@open-ost.ch?subject=Game%20Jam%20Anmeldung&body=Hallo%20zusammen!%0A%0AIch%20w%C3%BCrde%20gerne%20am%20Game%20Jam%20teilnehmen%20%3A)%0AName%3A%20%0AVorname%3A%0AAllergien%2FErn%C3%A4hrungsvorlieben%3A%0A%0A(Optional)%0ATeamname%3A%0ATeammitglieder%3A%0A%0AIch%20bin%20an%20folgenden%20Tagen%20dabei%20beim%20Essen%3A%0A-%20%5B%20%5D%20Freitag%20Abend%3A%20%0A-%20%5B%20%5D%20Samstag%20Morgen%3A%0A-%20%5B%20%5D%20Samstag%20Mittag%3A%0A-%20%5B%20%5D%20Samstag%20Abend%3A%20%0A-%20%5B%20%5D%20Sonntag%20Morgen%3A%0A-%20%5B%20%5D%20Sonntag%20Mittag%3A%0A%0AIch%20habe%20schon%20Erfahrung%20in%20der%20Game-Entwicklung%20mit%3A%0A-%20%5B%20%5D%20Godot%0A-%20%5B%20%5D%20Unity%0A-%20%5B%20%5D%20Keine%20%0A-%20%5B%20%5D%20Weiteres...%0A%0ALiebe%20Gr%C3%BCsse">
+      Hier Anmelden!
+    </a>
+  </div>
+</noscript>
+<form id="signup-form" method="POST" action="https://mgr.open-ost.ch/submit" target="_self" class="js-only mb-10">
+  <fieldset>
+    <legend>Du bist?</legend>
+    <input type="hidden" name="db_name" value="/data/game-jam-2027.sqlite" />
+    <label for="email">E-Mail</label>
+    <input type="email" id="email" name="email" required autocomplete="email" />
+    <label for="first_name">Vorname (oder Spitzname)</label>
+    <input type="text" id="first_name" name="first_name" required autocomplete="given-name" />
+    <label for="last_name">Nachname</label>
+    <input type="text" id="last_name" name="last_name" autocomplete="family-name" />
+    <label for="team">Teamname</label>
+    <input type="text" id="team" name="team" />
+  </fieldset>
+  <fieldset>
+    <legend>Geschlecht</legend>
+    <input type="radio" id="m" value="m" name="gender" />
+    <label for="m">Männlich</label>
+    <br />
+    <input type="radio" id="w" value="w" name="gender" />
+    <label for="w">Weiblich</label>
+    <br />
+    <input type="radio" id="n" value="n" name="gender" />
+    <label for="n">Nicht angeben</label>
+  </fieldset>
+  <fieldset>
+    <legend>An diesen Tagen esse ich mit</legend>
+    <input type="checkbox" id="food_1_e" name="food_1_e" />
+    <label for="food_1_e">Freitag Abend</label>
+    <br />
+    <input type="checkbox" id="food_2_m" name="food_2_m" />
+    <label for="food_2_m">Samstag Morgen</label>
+    <br />
+    <input type="checkbox" id="food_2_n" name="food_2_n" />
+    <label for="food_2_n">Samstag Mittag</label>
+    <br />
+    <input type="checkbox" id="food_2_e" name="food_2_e" />
+    <label for="food_2_e">Samstag Abend</label>
+    <br />
+    <input type="checkbox" id="food_3_m" name="food_3_m" />
+    <label for="food_3_m">Sonntag Morgen</label>
+    <br />
+    <input type="checkbox" id="food_3_n" name="food_3_n" />
+    <label for="food_3_n">Sonntag Mittag</label>
+    <br />
+    <label for="allergies">Allergien/Ernährungsvorlieben</label>
+    <textarea id="allergies" name="allergies" />
+  </fieldset>
+  <fieldset>
+    <legend>Ich habe schon Erfahrung mit</legend>
+    <input type="checkbox" id="godot" name="godot" />
+    <label for="godot">Godot</label>
+    <br />
+    <input type="checkbox" id="unity" name="unity" />
+    <label for="unity">Unity</label>
+    <br />
+    <input type="checkbox" id="programming" name="programming" />
+    <label for="programming">Programmieren</label>
+    <br />
+    <input type="checkbox" id="none" name="none" />
+    <label for="none">Keine</label>
+    <br />
+    <label for="other">Andere</label>
+    <textarea id="other" name="other" />
+  </fieldset>
+  <div>
+    <altcha-widget challenge="https://mgr.open-ost.ch/challenge" name="altchaToken" workers="4" language="de"
+      type="native" language="de" auto="onsubmit" retryOnOutOfMemoryError="true"></altcha-widget>
+    <p id="signup-form-status"></p>
+  </div>
+  <div>
+    <!-- <p class="end-info">Anmeldeschluss am 27.5.27</p> -->
+    <div class="button">
+      <button type="submit">Anmelden</button>
+    </div>
+  </div>
+</form>
+
+ <!-- <script>
+    document
+      .querySelector(".js-only")
+      .forEach((e) => e.classList.remove("js-only"));
+    document
+      .querySelector("#signup-form")
+      .addEventListener("submit", async (e) => {
+        e.preventDefault();
+        const form = e.currentTarget;
+        const response = await fetch(form.action, {
+          method: form.method,
+          headers: {
+            "Content-Type": "application/x-www-form-urlencoded;charset=UTF-8",
+          },
+          body: new URLSearchParams(new FormData(form)),
+        });
+        document.querySelector("#signup-form-status").textContent =
+          response.ok
+            ? "Super! Du solltest bald ein E-Mail erhalten"
+            : "Etwas ist schief geloffen... Versuche es bitte nochmals oder sende ein E-Mail an info@open-ost.ch";
+      });
+  </script> -->
