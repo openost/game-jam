@@ -5,6 +5,8 @@ import GameJamGame from "../components/homepage/GameJamGame.astro";
 import SponsorsAndPartners from "../components/homepage/SponsorsAndPartners.astro";
 import Inspiration from "../components/homepage/Inspiration.astro";
 import Program from "../components/homepage/Program.astro";
+
+import Button from '../game-jam-planner/ui/button.tsx';
 ---
 
 <html lang="de">
@@ -42,6 +44,8 @@ import Program from "../components/homepage/Program.astro";
 <body>
   <main>
     <section>
+                        <Button type='button' client:load>Primär</Button>
+       
       <h1 class="title">
         <p id="open">OPEN</p>
         <p id="game-jam">GAME JAM</p>
@@ -118,7 +122,7 @@ import Program from "../components/homepage/Program.astro";
         <h2>Unser kleines Game zum Game Jam</h2>
         <GameJamGame />
     </section>
-    
+
     <!-- <section>
       <h2>Inspiration</h2>
       <Inspiration />

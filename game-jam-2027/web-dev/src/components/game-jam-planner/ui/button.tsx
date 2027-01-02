@@ -1,6 +1,6 @@
 import * as React from 'react';
 import { cva, type VariantProps } from 'class-variance-authority';
-import { mergeClassNames } from '@/lib/utils';
+import { mergeClassNames } from '../lib/utils';
 import { Slot } from 'radix-ui';
 
 const buttonVariants = cva('font-pixel mx-1 relative hover:top-[5px] hover:left-[6px]', {
