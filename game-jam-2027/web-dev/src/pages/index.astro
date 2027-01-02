@@ -2,26 +2,7 @@
 import "../styles/global.css";
 ---
 
-<!-- <html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
-	</head>
-	<body>
-		<h1>Astro</h1>
-    <h1 class="text-3xl font-bold underline">
-  Hello world!
-</h1>
-	</body>
-</html> -->
-
-<!doctype html>
-<html lang="en">
-
+<html lang="de">
 <head>
   <meta charset="UTF-8" />
   <title>Open Game Jam</title>
@@ -30,7 +11,8 @@ import "../styles/global.css";
   <link rel="icon" type="image/png" sizes="32x32" href="img/jam.png" />
   <link rel="icon" type="image/png" sizes="16x16" href="img/jam.png" />
   <link rel="apple-touch-icon" type="image/png" sizes="180x180" href="img/jam.png" />
-  <!-- <link rel="icon" type="image/svg+xml" href="favicon.svg" /> -->
+  <link rel="icon" href="/favicon.ico" />
+
   <meta name="theme-color" content="#f9b26f" />
   <meta property="og:title" content="Open Game Jam" />
   <meta property="og:description"
@@ -43,10 +25,13 @@ import "../styles/global.css";
       Mai 2027!" />
   <meta name="twitter:image" content="img/jam.png" />
   <link rel="manifest" href="manifest.webmanifest" />
-  <link rel="stylesheet" href="style.css" />
+  <!-- <link rel="stylesheet" href="style.css" /> -->
 
   <script async defer src="https://cdn.jsdelivr.net/gh/altcha-org/altcha/dist/main/altcha.min.js"
     type="module"></script>
+
+		<meta name="generator" content={Astro.generator} />
+
 </head>
 
 <body>
@@ -362,7 +347,7 @@ import "../styles/global.css";
     </section>
   </main>
 
-  <script>
+  <!-- <script>
     document
       .querySelector(".js-only")
       .forEach((e) => e.classList.remove("js-only"));
@@ -383,7 +368,7 @@ import "../styles/global.css";
             ? "Super! Du solltest bald ein E-Mail erhalten"
             : "Etwas ist schief geloffen... Versuche es bitte nochmals oder sende ein E-Mail an info@open-ost.ch";
       });
-  </script>
+  </script> -->
 </body>
 
 </html>
