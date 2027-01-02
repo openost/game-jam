@@ -1,0 +1,225 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@import "./static.css";
+
+@import "../fonts/fonts.css";
+
+/* Wir haben uns dafür entschieden, keinen Dark Mode umzusetzen. */
+/* @custom-variant dark (&:is(.dark *)); */
+
+@theme inline {
+  /* disable tailwind colors */
+  --color-*: initial;
+
+  /* tailwind theme colors */
+  /* theme colors direkt als tailwind variablen geschrieben, da sie sowieso von tailwind genutzt werden */
+  --color-purple: #943066;
+  --color-purple-light: #72254ea5;
+  --color-purple-medium: #943066a5;
+  --color-orange: linear-gradient(
+    to bottom,
+    rgba(249, 178, 111, 1) 0%,
+    rgba(245, 144, 87, 1) 100%
+  );
+  --color-orange-flat: rgba(249, 178, 111, 1);
+  --color-brown: #6f3129ff;
+  --color-orange-medium: #ffdec5ff;
+  --color-shadow: #e7c9c9c5;
+  --color-orange-light: #ffd97f97;
+  --color-white: #fff;
+
+  /* tailwind colors */
+  --color-background: linear-gradient(
+    to bottom,
+    rgba(249, 178, 111, 1) 0%,
+    rgba(245, 144, 87, 1) 100%
+  );
+  --foreground: var(--color-brown);
+  --card: var(--color-white);
+  --card-foreground: var(--color-brown);
+
+  --primary: var(--color-purple);
+  --primary-foreground: var(--color-white);
+  --secondary: #eebd47;
+  --secondary-foreground: var(--color-brown);
+
+  --color-tertiary: #4dc116;
+
+  /* current selection in dropdown */
+  --accent: var(--color-purple-medium);
+  --accent-foreground: var(--color-white);
+
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  /* popover for select */
+  --color-popover-foreground: var(--color-purple);
+  --color-popover: var(--color-white);
+  --color-card-foreground: var(--color-purple);
+  --color-card: var(--color-white);
+  --color-foreground: var(--foreground);
+
+  /* success, error, warning colors */
+  --color-success: var(--success);
+  --color-warning: var(--warning);
+  --color-error: var(--error);
+
+  /* base colors */
+  --muted-foreground: var(--color-purple);
+  --ring: var(--color-purple);
+  --background-light: 21px 23px 0 -6px var(--color-orange-medium);
+  --success: #52a900ff;
+  --warning: #f8ac07;
+  --error: #fa5415;
+  --destructive: #ef4444;
+  --border: #e5e7eb;
+  --input: #e5e7eb;
+
+  /* text colors */
+  --color-heading: var(--color-brown);
+  --color-body: var(--color-brown);
+  --color-light: var(--color-brown);
+  --color-dark: var(--color-white);
+
+  /* text sizes */
+  --text-h1: clamp(2rem, 7vw, 4rem);
+  --text-h2: clamp(13px, 1vw, 16px);
+  --text-h3: clamp(15px, 1.25vw, 16px);
+  --text-body: clamp(15px, 1.1vw, 16px);
+  --text-sm: var(--text-body);
+  --text-xs: 10px; /* badge */
+  --text-base-xs: 12px;
+  --text-button: 13px;
+
+  /* tailwind font */
+  --font-sans: "Roboto Condensed", ui-sans-serif, system-ui, sans-serif;
+  --font-pixel: "Minecraftia", var(--font-sans);
+  --font-square: "Square", var(--font-pixel);
+  --font-squareo: "Squareo", "Square", var(--font-pixel);
+  --font-heading: var(--font-pixel);
+
+  /* line-height */
+  --leading-default: 1.2;
+
+  --radius: 0.625rem;
+
+  /* shadows */
+  --shadow: 21px 23px 0 -6px var(--color-shadow);
+  --shadow-xs: 5px 6px 0 0px var(--color-purple-light);
+  --shadow-xs-focus: 5px 6px 0 0px var(--color-purple-medium);
+  --shadow-xs-hover: 1px 1px 0 0px var(--color-purple-light);
+  --shadow-xs-color-hover: 0px 0px 0 0px var(--color-purple-light);
+
+  --shadow-secondary: 21px 23px 0 -6px var(--color-orange);
+  --shadow-secondary-xs: 5px 6px 0 0px var(--color-orange-light);
+  --shadow-secondary-xs-focus: 5px 6px 0 0px var(--color-orange-medium);
+  --shadow-secondary-xs-hover: 1px 1px 0 0px var(--color-orange-light);
+  --shadow-secondary-xs-color-hover: 0px 0px 0 0px var(--color-orange-light);
+
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-4xl: calc(var(--radius) * 2.6);
+}
+
+@layer base {
+  h1 {
+    @apply font-square text-h1 text-center text-heading;
+    @apply mb-4 leading-default;
+  }
+
+  h2 {
+    @apply font-pixel text-h2 text-light;
+    @apply mb-4 leading-default;
+  }
+
+  h3 {
+    @apply font-pixel text-h3 text-light leading-default;
+  }
+
+  body {
+    @apply font-sans text-base text-body leading-default;
+    font-weight: 400;
+  }
+
+  label {
+    line-height: 2;
+    @apply font-pixel mb-[-0.5em] mt-2;
+  }
+
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+
+  input {
+    @apply bg-orange-light;
+  }
+
+  hr {
+    @apply my-4 bg-orange-flat;
+    height: 2px;
+    color: transparent;
+  }
+}
+
+@layer font-pixel-overwrite {
+  input {
+    @apply font-pixel pt-[1em];
+  }
+}
+
+@utility button {
+  box-shadow: 2px 2px 0 var(--color-purple-medium);
+  transition:
+    box-shadow 150ms ease,
+    transform 150ms ease;
+  color: var(--color-primary-foreground);
+}
+
+@layer utilities {
+  .font-pixel {
+    padding-top: 0.8em;
+  }
+}
+
+/* not with tailwind! */
+:root {
+  font-family:
+    var(--font-sans),
+    Inter,
+    ui-sans-serif,
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    sans-serif;
+  color: var(--foreground);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: var(--color-orange-flat); /* fallback */
+  background-color: var(--color-orange);
+  background: var(--color-orange);
+
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
