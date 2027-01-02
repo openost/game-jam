@@ -4,7 +4,7 @@
 
 @import "./static.css";
 
-@import "../fonts/fonts.css";
+@import "./fonts.css";
 
 /* Wir haben uns dafür entschieden, keinen Dark Mode umzusetzen. */
 /* @custom-variant dark (&:is(.dark *)); */
@@ -86,7 +86,7 @@
   --border: #e5e7eb;
   --input: #e5e7eb;
 
-  /* text colors */
+  /* text colors use color-heading as .text-heading and color-body as .text-body */
   --color-heading: var(--color-brown);
   --color-body: var(--color-brown);
   --color-light: var(--color-brown);
@@ -96,8 +96,8 @@
   --text-h1: clamp(2rem, 7vw, 4rem);
   --text-h2: clamp(13px, 1vw, 16px);
   --text-h3: clamp(15px, 1.25vw, 16px);
-  --text-body: clamp(15px, 1.1vw, 16px);
-  --text-sm: var(--text-body);
+  --text-body-size: clamp(15px, 1.1vw, 16px);
+  --text-sm: var(--text-body-size);
   --text-xs: 10px; /* badge */
   --text-base-xs: 12px;
   --text-button: 13px;
@@ -140,7 +140,8 @@
   }
 
   h2 {
-    @apply font-pixel text-h2 text-light;
+    @apply font-bold text-h2 text-light;
+    /* @apply font-pixel text-h2 text-light; */
     @apply mb-4 leading-default;
   }
 
@@ -149,8 +150,14 @@
   }
 
   body {
-    @apply font-sans text-base text-body leading-default;
+    @apply font-sans text-base text-body-size leading-default;
     font-weight: 400;
+  }
+
+  .content p {
+    @apply text-brown;
+    margin-top: 1em;
+    margin-bottom: 1em;
   }
 
   label {

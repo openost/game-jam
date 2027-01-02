@@ -4,7 +4,7 @@
   font-family: "Square";
   font-style: normal;
   font-weight: 400;
-  src: url("../fonts/square.ttf") format("truetype");
+  src: url("/fonts/square.ttf") format("truetype");
 }
 
 /* squareo (Square Outlined) */
@@ -13,7 +13,7 @@
   font-family: "Squareo";
   font-style: normal;
   font-weight: 400;
-  src: url("../fonts/squareo.ttf") format("truetype");
+  src: url("/fonts/squareo.ttf") format("truetype");
 }
 
 /* pixelify-sans-regular - latin */
@@ -22,7 +22,7 @@
   font-family: "Minecraftia";
   font-style: normal;
   font-weight: 400;
-  src: url("../fonts/minecraftia-regular.ttf") format("truetype"); /* Chrome 4+, Firefox 3.5+, IE 9+, Safari 3.1+, iOS 4.2+, Android Browser 2.2+ */
+  src: url("/fonts/minecraftia-regular.ttf") format("truetype"); /* Chrome 4+, Firefox 3.5+, IE 9+, Safari 3.1+, iOS 4.2+, Android Browser 2.2+ */
 }
 
 /* roboto-condensed-regular - latin */
@@ -32,9 +32,9 @@
   font-style: normal;
   font-weight: 400;
   src:
-    url("../fonts/roboto/roboto-condensed-v31-latin-regular.woff2")
+    url("/fonts/roboto/roboto-condensed-v31-latin-regular.woff2")
       format("woff2"),
-    url("../fonts/roboto/roboto-condensed-v31-latin-regular.ttf")
+    url("/fonts/roboto/roboto-condensed-v31-latin-regular.ttf")
       format("truetype");
 }
 
@@ -45,9 +45,8 @@
   font-style: italic;
   font-weight: 400;
   src:
-    url("../fonts/roboto/roboto-condensed-v31-latin-italic.woff2")
-      format("woff2"),
-    url("../fonts/roboto/roboto-condensed-v31-latin-italic.ttf")
+    url("/fonts/roboto/roboto-condensed-v31-latin-italic.woff2") format("woff2"),
+    url("/fonts/roboto/roboto-condensed-v31-latin-italic.ttf")
       format("truetype");
 }
 
@@ -57,7 +56,7 @@
   font-family: "Roboto Condensed";
   font-style: normal;
   font-weight: 500;
-  src: url("../fonts/roboto-condensed-v31-latin-500.woff2") format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+  src: url("/fonts/roboto-condensed-v31-latin-500.woff2") format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
 }
 
 /* roboto-condensed-500italic - latin */
@@ -66,8 +65,7 @@
   font-family: "Roboto Condensed";
   font-style: italic;
   font-weight: 500;
-  src: url("../fonts/roboto-condensed-v31-latin-500italic.woff2")
-    format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+  src: url("/fonts/roboto-condensed-v31-latin-500italic.woff2") format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
 }
 
 /* roboto-condensed-600 - latin */
@@ -77,8 +75,8 @@
   font-style: normal;
   font-weight: 600;
   src:
-    url("../fonts/roboto/roboto-condensed-v31-latin-600.woff2") format("woff2"),
-    url("../fonts/roboto/roboto-condensed-v31-latin-600.ttf") format("truetype");
+    url("/fonts/roboto/roboto-condensed-v31-latin-600.woff2") format("woff2"),
+    url("/fonts/roboto/roboto-condensed-v31-latin-600.ttf") format("truetype");
 }
 
 /* roboto-condensed-600italic - latin */
@@ -88,9 +86,9 @@
   font-style: italic;
   font-weight: 600;
   src:
-    url("../fonts/roboto/roboto-condensed-v31-latin-600italic.woff2")
+    url("/fonts/roboto/roboto-condensed-v31-latin-600italic.woff2")
       format("woff2"),
-    url("../fonts/roboto/roboto-condensed-v31-latin-600italic.ttf")
+    url("/fonts/roboto/roboto-condensed-v31-latin-600italic.ttf")
       format("truetype");
 }
 
@@ -101,8 +99,8 @@
   font-style: normal;
   font-weight: 700;
   src:
-    url("../fonts/roboto/roboto-condensed-v31-latin-700.woff2") format("woff2"),
-    url("../fonts/roboto/roboto-condensed-v31-latin-700.ttf") format("truetype");
+    url("/fonts/roboto/roboto-condensed-v31-latin-700.woff2") format("woff2"),
+    url("/fonts/roboto/roboto-condensed-v31-latin-700.ttf") format("truetype");
 }
 
 /* roboto-condensed-700italic - latin */
@@ -112,9 +110,9 @@
   font-style: italic;
   font-weight: 700;
   src:
-    url("../fonts/roboto/roboto-condensed-v31-latin-700italic.woff2")
+    url("/fonts/roboto/roboto-condensed-v31-latin-700italic.woff2")
       format("woff2"),
-    url("../fonts/roboto/roboto-condensed-v31-latin-700italic.ttf")
+    url("/fonts/roboto/roboto-condensed-v31-latin-700italic.ttf")
       format("truetype");
 }
 
@@ -125,8 +123,8 @@
   font-style: normal;
   font-weight: 800;
   src:
-    url("../fonts/roboto/roboto-condensed-v31-latin-800.woff2") format("woff2"),
-    url("../fonts/roboto/roboto-condensed-v31-latin-800.ttf") format("truetype");
+    url("/fonts/roboto/roboto-condensed-v31-latin-800.woff2") format("woff2"),
+    url("/fonts/roboto/roboto-condensed-v31-latin-800.ttf") format("truetype");
 }
 /* roboto-condensed-800italic - latin */
 @font-face {
@@ -135,9 +133,9 @@
   font-style: italic;
   font-weight: 800;
   src:
-    url("../fonts/roboto/roboto-condensed-v31-latin-800italic.woff2")
+    url("/fonts/roboto/roboto-condensed-v31-latin-800italic.woff2")
       format("woff2"),
-    url("../fonts/roboto/roboto-condensed-v31-latin-800italic.ttf")
+    url("/fonts/roboto/roboto-condensed-v31-latin-800italic.ttf")
       format("truetype");
 }
 
@@ -148,9 +146,9 @@
   font-style: normal;
   font-weight: 900;
   src:
-    url("../fonts/roboto/roboto-condensed-v31-latin-900.woff2") format("woff2"),
+    url("/fonts/roboto/roboto-condensed-v31-latin-900.woff2") format("woff2"),
 
-      url("../fonts/roboto/roboto-condensed-v31-latin-900.ttf")
+      url("/fonts/roboto/roboto-condensed-v31-latin-900.ttf")
       format("truetype");
 } */
 
@@ -161,9 +159,9 @@
   font-style: italic;
   font-weight: 900;
   src:
-    url("../fonts/roboto/roboto-condensed-v31-latin-900italic.woff2")
+    url("/fonts/roboto/roboto-condensed-v31-latin-900italic.woff2")
       format("woff2"),
 
-      url("../fonts/roboto/roboto-condensed-v31-latin-900italic.ttf")
+      url("/fonts/roboto/roboto-condensed-v31-latin-900italic.ttf")
       format("truetype");
 } */

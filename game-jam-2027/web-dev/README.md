@@ -14,6 +14,10 @@ Wieso TS Lösung und nicht andere Programmiersprache? Weil es sich so gut und ei
 - [ ] itch io game selber hosten ohne iframe (Dateien sind vorhanden)
 - [ ] Bildergalerie für Fotos erstellen
   - [ ] https://docs.astro.build/en/recipes/build-custom-img-component/
+- [ ] JS für Signup in Astro
+- [ ] Abstände zwischen Text und HTML Tags (z.B. `text und<a href..>`)
+- [ ] alle Links im Text korrekt anzeigen
+- [ ] static.css auflösen
 
 ---------------
 
