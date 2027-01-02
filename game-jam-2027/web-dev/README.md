@@ -18,6 +18,8 @@ Wieso TS Lösung und nicht andere Programmiersprache? Weil es sich so gut und ei
   - [ ] Test für Formular erstellen (unit test? manueller test mit email vereinfachen? Fehlermeldung oder ERfolg wird angezeigt)
 - [ ] Abstände zwischen Text und HTML Tags (z.B. `text und<a href..>`)
 - [ ] alle Links im Text korrekt anzeigen
+- [ ] Docker Build automatisieren https://docs.astro.build/en/recipes/docker/
+  - [ ] ich habe jetzt einfach den `dist` Ordner zu `/web` kopiert
 
 - [ ] UI Reference von Game Jam Planner?
 - [ ] minecraftia Font ersetzen mit schönerer Schriftfamilie (selber anpassen, weil ich keine bessere Font finde?)
