@@ -6,7 +6,7 @@ import SponsorsAndPartners from "../components/homepage/SponsorsAndPartners.astr
 import Inspiration from "../components/homepage/Inspiration.astro";
 import Program from "../components/homepage/Program.astro";
 
-import Button from '../game-jam-planner/ui/button.tsx';
+import {Button} from '../components/game-jam-planner/ui/button.tsx';
 ---
 
 <html lang="de">
@@ -44,7 +44,6 @@ import Button from '../game-jam-planner/ui/button.tsx';
 <body>
   <main>
     <section>
-                        <Button type='button' client:load>Primär</Button>
        
       <h1 class="title">
         <p id="open">OPEN</p>
@@ -71,9 +70,14 @@ import Button from '../game-jam-planner/ui/button.tsx';
     </section>
     <section>
       <h2>Games auf itch.io</h2>
-      <div class="button">
-        <a href="https://open-ost.ch/itch-io-2027">Spiele die Games des Game Jam 2027</a>
-      </div>
+
+      <div class="flex justify-center">
+
+          <Button class="" type='button' >        
+              <a class="text-white" href="https://open-ost.ch/itch-io-2026">Spiele die Games des Game Jam 2026</a>
+            </Button>
+        </div>
+
     </section>
     <section>
       <h2>Wo?</h2>
@@ -96,7 +100,7 @@ import Button from '../game-jam-planner/ui/button.tsx';
           innerhalb einer kurzen Zeitspanne ein Spiel zu entwickeln. Dabei
           arbeiten Personen mit verschiedenen Kenntnissen interdisziplinär
           zusammen.
-          <br> <a href="https://de.wikipedia.org/wiki/Game_Jam" target="_blank"
+          <br> <a class="link" href="https://de.wikipedia.org/wiki/Game_Jam" target="_blank"
           title="Game Jam auf Wikipedia">Wikipedia-Artikel zu Game Jam</a>
         </p>
         <p>
@@ -107,12 +111,12 @@ import Button from '../game-jam-planner/ui/button.tsx';
           etwas was Open Source ist.
         </p>
         <p>
-          Organisiert vom <a href="https://www.open-ost.ch/events/game-jam/" target="_blank"
+          Organisiert vom <a class="link" href="https://www.open-ost.ch/events/game-jam/" target="_blank"
             title="Der Game Jam auf der Open Ost Website"> <strong>open\OST</strong>
           </a> Verein an der OST Rapperswil, Schweiz.
         </p>
         <p>
-          Fragen? Du kannst du uns auf <a href="https://matrix.to/#/#game-jam:open-ost.ch" title="Matrix link">Matrix</a> oder <a href="https://discord.gg/ck3jGP3sc" title="Discord link">
+          Fragen? Du kannst du uns auf <a class="link" href="https://matrix.to/#/#game-jam:open-ost.ch" title="Matrix link">Matrix</a> oder <a class="link" href="https://discord.gg/ck3jGP3sc" title="Discord link">
             Discord</a> kontaktieren.
         </p>
         <Program />
